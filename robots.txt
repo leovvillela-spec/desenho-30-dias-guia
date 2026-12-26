@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leovvillela-spec.github.io/desenho-30-dias-guia/sitemap.xml
